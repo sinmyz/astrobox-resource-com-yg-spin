@@ -1,0 +1,50 @@
+{
+  "item": {
+    "id": "com.yg.spin",
+    "restype": "quick_app",
+    "name": "转盘",
+    "description": "转盘 · 随机决策\n\n转一下，帮你把纠结的事定下来。\n\n四个类别：吃什么、喝什么、休息、真心话。前三类各 8 个候选，自由选 2–6 个；真心话是 100 条随机题库，聚会直接用。",
+    "preview": [
+      "media/6074.png",
+      "media/6071.png",
+      "media/6072.png"
+    ],
+    "icon": "media/6070.png",
+    "cover": "media/6078.webp",
+    "author": [
+      {
+        "name": "sinmy",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.2.1",
+      "file_name": "downloads/转盘-rw5-432x514.rpk",
+      "versionCode": 10
+    },
+    "xmrw6": {
+      "version": "1.2.1",
+      "file_name": "downloads/转盘-rw6-432x514.rpk",
+      "versionCode": 10
+    },
+    "xmws3": {
+      "version": "1.2.1",
+      "file_name": "downloads/转盘-s3-466x466.rpk",
+      "versionCode": 10
+    },
+    "xmws4": {
+      "version": "1.2.1",
+      "file_name": "downloads/转盘-s4-466x466.rpk",
+      "versionCode": 10
+    },
+    "xmws5": {
+      "version": "1.2.1",
+      "file_name": "downloads/转盘-s5-480x480.rpk",
+      "versionCode": 10
+    }
+  },
+  "ext": {}
+}
