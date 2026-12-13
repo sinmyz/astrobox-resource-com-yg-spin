@@ -18,7 +18,23 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/iEW7Vg5f7W",
+      "icon": "chat-circle"
+    },
+    {
+      "title": "在github中查看开发者",
+      "url": "https://github.com/sinmyz",
+      "icon": "github-logo"
+    },
+    {
+      "title": "捐赠开发者",
+      "url": "https://afdian.com/a/hisinmy",
+      "icon": "link"
+    }
+  ],
   "downloads": {
     "xmrw5": {
       "version": "1.2.1",
